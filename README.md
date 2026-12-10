@@ -36,6 +36,7 @@ This is a learning portfolio. The topics listed here reflect ongoing studies and
 | [Burp Suite](./burp-suite/README.md) | Tools and workflows I am practicing |
 | [Server-side vulnerabilities](./web-security/server-side-vulnerabilities/README.md) | Study notes and lab documentation |
 | [Web Cache Deception](./web-security/web-cache-deception/README.md) | Concepts and practical notes |
+| [Web Cache Poisoning](./web-security/web-cache-poisoning/unkeyed-header/README.md) | Completed lab: poisoning through an unkeyed header |
 | [Security fundamentals](./notes/security-fundamentals.md) | General web security notes |
 | [Tools and resources](./resources/useful-tools.md) | Tools and learning resources |
 
