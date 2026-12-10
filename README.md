@@ -36,7 +36,8 @@ This is a learning portfolio. The topics listed here reflect ongoing studies and
 | [Burp Suite](./burp-suite/README.md) | Tools and workflows I am practicing |
 | [Server-side vulnerabilities](./web-security/server-side-vulnerabilities/README.md) | Study notes and lab documentation |
 | [Web Cache Deception](./web-security/web-cache-deception/README.md) | Concepts and practical notes |
-| [Web Cache Poisoning](./web-security/web-cache-poisoning/unkeyed-header/README.md) | Completed lab: poisoning through an unkeyed header |
+| [Completed labs](./web-security/completed-labs/README.md) | List of completed PortSwigger Academy labs |
+| [Web Cache Poisoning](./web-security/web-cache-poisoning/unkeyed-header/README.md) | Detailed write-up: poisoning through an unkeyed header |
 | [Security fundamentals](./notes/security-fundamentals.md) | General web security notes |
 | [Tools and resources](./resources/useful-tools.md) | Tools and learning resources |
 
@@ -92,6 +93,8 @@ Este é um portfólio de aprendizado. Os temas apresentados refletem estudos e e
 | [Burp Suite](./burp-suite/README.md) | Ferramentas e fluxos que estou praticando |
 | [Vulnerabilidades server-side](./web-security/server-side-vulnerabilities/README.md) | Anotações e documentação de laboratórios |
 | [Web Cache Deception](./web-security/web-cache-deception/README.md) | Conceitos e anotações práticas |
+| [Laboratórios concluídos](./web-security/completed-labs/README.md) | Lista de laboratórios concluídos na PortSwigger Academy |
+| [Web Cache Poisoning](./web-security/web-cache-poisoning/unkeyed-header/README.md) | Documentação detalhada sobre cabeçalho não incluído na chave de cache |
 | [Fundamentos de segurança](./notes/security-fundamentals.md) | Anotações gerais sobre segurança web |
 | [Ferramentas e recursos](./resources/useful-tools.md) | Ferramentas e recursos de aprendizado |
 
