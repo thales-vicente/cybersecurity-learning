@@ -1,0 +1,64 @@
+# Completed PortSwigger Web Security Academy Labs
+
+[English](#english) · [Português](#português)
+
+This page tracks labs that I have completed in the PortSwigger Web Security Academy. Completion status is based on my own progress.
+
+## English
+
+<sub>Completed practical exercises — Apprentice level where indicated by the Academy.</sub>
+
+| Lab | Main topic |
+|---|---|
+| [File path traversal, simple case](https://portswigger.net/web-security/file-path-traversal/lab-simple) | Path traversal / directory traversal |
+| [Unprotected admin functionality](https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality) | Access control |
+| [Unprotected admin functionality with unpredictable URL](https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality-with-unpredictable-url) | Access control and obscured administrative paths |
+| [User role controlled by request parameter](https://portswigger.net/web-security/access-control/lab-user-role-controlled-by-request-parameter) | Broken access control / privilege manipulation |
+| [User ID controlled by request parameter, with unpredictable user IDs](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids) | IDOR / insecure direct object references |
+| [User ID controlled by request parameter with password disclosure](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-password-disclosure) | IDOR and sensitive information disclosure |
+| [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) | Authentication / username enumeration |
+| [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass) | Multi-factor authentication |
+| [Web cache poisoning with an unkeyed header](https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header) | Web cache poisoning / unkeyed header |
+
+### Skills practiced
+
+- Recognizing access-control weaknesses and authorization failures.
+- Understanding how request parameters can influence user identity or privileges.
+- Identifying path traversal risks.
+- Understanding authentication weaknesses, including username enumeration and 2FA bypass.
+- Exploring how unkeyed request headers can affect cached responses.
+
+I will add individual technical write-ups as I document the methodology, observations, impact, and mitigations for each lab.
+
+## Português
+
+Esta página acompanha os laboratórios que concluí na PortSwigger Web Security Academy. O status de conclusão reflete meu próprio progresso.
+
+<sub>Exercícios práticos concluídos — nível Apprentice quando indicado pela plataforma.</sub>
+
+| Laboratório | Tema principal |
+|---|---|
+| [File path traversal, simple case](https://portswigger.net/web-security/file-path-traversal/lab-simple) | Path traversal / traversal de diretórios |
+| [Unprotected admin functionality](https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality) | Controle de acesso |
+| [Unprotected admin functionality with unpredictable URL](https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality-with-unpredictable-url) | Controle de acesso e caminhos administrativos ocultos |
+| [User role controlled by request parameter](https://portswigger.net/web-security/access-control/lab-user-role-controlled-by-request-parameter) | Falha de controle de acesso / manipulação de privilégios |
+| [User ID controlled by request parameter, with unpredictable user IDs](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids) | IDOR / referência direta insegura a objetos |
+| [User ID controlled by request parameter with password disclosure](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-password-disclosure) | IDOR e exposição de informação sensível |
+| [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) | Autenticação / enumeração de usuários |
+| [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass) | Autenticação de dois fatores |
+| [Web cache poisoning with an unkeyed header](https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header) | Web Cache Poisoning / cabeçalho não incluído na chave de cache |
+
+### Competências praticadas
+
+- Reconhecimento de falhas de controle de acesso e autorização.
+- Entendimento de como parâmetros de requisição podem influenciar identidade e privilégios.
+- Identificação de riscos de path traversal.
+- Compreensão de falhas de autenticação, incluindo enumeração de usuários e bypass de 2FA.
+- Análise de como cabeçalhos não incluídos na chave de cache podem afetar respostas armazenadas.
+
+Vou adicionar documentações técnicas individuais conforme registrar a metodologia, as observações, o impacto e as mitigações de cada laboratório.
+
+---
+
+All exercises were completed in the PortSwigger Web Security Academy training environment.  
+Todos os exercícios foram realizados no ambiente de treinamento da PortSwigger Web Security Academy.
