@@ -20,6 +20,7 @@ This page tracks labs that I have completed in the PortSwigger Web Security Acad
 | [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass) | Multi-factor authentication |
 | [Web cache poisoning with an unkeyed header](https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header) | Web cache poisoning / unkeyed header |
 | [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost) | Server-Side Request Forgery (SSRF) |
+| [Basic SSRF against another back-end system](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-another-backend-system) | Server-Side Request Forgery (SSRF) |
 
 ### Skills practiced
 
@@ -50,6 +51,7 @@ Esta página acompanha os laboratórios que concluí na PortSwigger Web Security
 | [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass) | Autenticação de dois fatores |
 | [Web cache poisoning with an unkeyed header](https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header) | Web Cache Poisoning / cabeçalho não incluído na chave de cache |
 | [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost) | Server-Side Request Forgery (SSRF) / falsificação de requisição do lado do servidor |
+| [Basic SSRF against another back-end system](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-another-backend-system) | Server-Side Request Forgery (SSRF) / falsificação de requisição do lado do servidor |
 
 ### Competências praticadas
 
