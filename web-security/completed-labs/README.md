@@ -21,6 +21,7 @@ This page tracks labs that I have completed in the PortSwigger Web Security Acad
 | [Web cache poisoning with an unkeyed header](https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header) | Web cache poisoning / unkeyed header |
 | [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost) | Server-Side Request Forgery (SSRF) |
 | [Basic SSRF against another back-end system](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-another-backend-system) | Server-Side Request Forgery (SSRF) |
+| [Remote code execution via web shell upload](https://portswigger.net/web-security/file-upload/lab-file-upload-remote-code-execution-via-web-shell-upload) | File upload / Remote Code Execution (RCE) |
 
 ### Skills practiced
 
@@ -29,7 +30,8 @@ This page tracks labs that I have completed in the PortSwigger Web Security Acad
 - Identifying path traversal risks.
 - Understanding authentication weaknesses, including username enumeration and 2FA bypass.
 - Exploring how unkeyed request headers can affect cached responses.
-- Testing an SSRF scenario in which a server-side request is directed toward a local service.
+- Testing SSRF scenarios in which server-side requests reach local and other back-end systems.
+- Identifying an unrestricted file upload issue and demonstrating server-side code execution through an uploaded PHP web shell.
 
 I will add individual technical write-ups as I document the methodology, observations, impact, and mitigations for each lab.
 
@@ -52,6 +54,7 @@ Esta página acompanha os laboratórios que concluí na PortSwigger Web Security
 | [Web cache poisoning with an unkeyed header](https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header) | Web Cache Poisoning / cabeçalho não incluído na chave de cache |
 | [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost) | Server-Side Request Forgery (SSRF) / falsificação de requisição do lado do servidor |
 | [Basic SSRF against another back-end system](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-another-backend-system) | Server-Side Request Forgery (SSRF) / falsificação de requisição do lado do servidor |
+| [Remote code execution via web shell upload](https://portswigger.net/web-security/file-upload/lab-file-upload-remote-code-execution-via-web-shell-upload) | Upload de arquivos / Execução remota de código (RCE) |
 
 ### Competências praticadas
 
@@ -60,7 +63,8 @@ Esta página acompanha os laboratórios que concluí na PortSwigger Web Security
 - Identificação de riscos de path traversal.
 - Compreensão de falhas de autenticação, incluindo enumeração de usuários e bypass de 2FA.
 - Análise de como cabeçalhos não incluídos na chave de cache podem afetar respostas armazenadas.
-- Teste de um cenário de SSRF em que uma requisição do servidor é direcionada a um serviço local.
+- Teste de cenários de SSRF em que requisições do servidor alcançam serviços locais e outros sistemas de back-end.
+- Identificação de falha de upload irrestrito de arquivos e demonstração de execução de código no servidor por meio de um web shell PHP enviado.
 
 Vou adicionar documentações técnicas individuais conforme registrar a metodologia, as observações, o impacto e as mitigações de cada laboratório.
 
