@@ -17,6 +17,7 @@ This page tracks labs that I have completed in the PortSwigger Web Security Acad
 | [User ID controlled by request parameter, with unpredictable user IDs](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids) | IDOR / insecure direct object references |
 | [User ID controlled by request parameter with password disclosure](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-password-disclosure) | IDOR and sensitive information disclosure |
 | [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) | Authentication / username enumeration |
+| [Username enumeration via subtly different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-subtly-different-responses) | Authentication / username enumeration (subtle response differences) |
 | [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass) | Multi-factor authentication |
 | [Web cache poisoning with an unkeyed header](https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header) | Web cache poisoning / unkeyed header |
 | [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost) | Server-Side Request Forgery (SSRF) |
@@ -29,7 +30,7 @@ This page tracks labs that I have completed in the PortSwigger Web Security Acad
 - Recognizing access-control weaknesses and authorization failures.
 - Understanding how request parameters can influence user identity or privileges.
 - Identifying path traversal risks.
-- Understanding authentication weaknesses, including username enumeration and 2FA bypass.
+- Understanding authentication weaknesses, including username enumeration through different and subtly different server responses, and 2FA bypass.
 - Exploring how unkeyed request headers can affect cached responses.
 - Testing SSRF scenarios in which server-side requests reach local and other back-end systems.
 - Identifying an unrestricted file upload issue and demonstrating server-side code execution through an uploaded PHP web shell.
@@ -52,6 +53,7 @@ Esta página acompanha os laboratórios que concluí na PortSwigger Web Security
 | [User ID controlled by request parameter, with unpredictable user IDs](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids) | IDOR / referência direta insegura a objetos |
 | [User ID controlled by request parameter with password disclosure](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-password-disclosure) | IDOR e exposição de informação sensível |
 | [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) | Autenticação / enumeração de usuários |
+| [Username enumeration via subtly different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-subtly-different-responses) | Autenticação / enumeração de usuários por diferenças sutis nas respostas |
 | [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass) | Autenticação de dois fatores |
 | [Web cache poisoning with an unkeyed header](https://portswigger.net/web-security/web-cache-poisoning/exploiting-design-flaws/lab-web-cache-poisoning-with-an-unkeyed-header) | Web Cache Poisoning / cabeçalho não incluído na chave de cache |
 | [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost) | Server-Side Request Forgery (SSRF) / falsificação de requisição do lado do servidor |
@@ -64,7 +66,7 @@ Esta página acompanha os laboratórios que concluí na PortSwigger Web Security
 - Reconhecimento de falhas de controle de acesso e autorização.
 - Entendimento de como parâmetros de requisição podem influenciar identidade e privilégios.
 - Identificação de riscos de path traversal.
-- Compreensão de falhas de autenticação, incluindo enumeração de usuários e bypass de 2FA.
+- Compreensão de falhas de autenticação, incluindo enumeração de usuários por diferenças nas respostas do servidor — inclusive diferenças sutis — e bypass de 2FA.
 - Análise de como cabeçalhos não incluídos na chave de cache podem afetar respostas armazenadas.
 - Teste de cenários de SSRF em que requisições do servidor alcançam serviços locais e outros sistemas de back-end.
 - Identificação de falha de upload irrestrito de arquivos e demonstração de execução de código no servidor por meio de um web shell PHP enviado.
