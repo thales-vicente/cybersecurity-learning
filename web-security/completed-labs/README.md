@@ -22,6 +22,7 @@ This page tracks labs that I have completed in the PortSwigger Web Security Acad
 | [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost) | Server-Side Request Forgery (SSRF) |
 | [Basic SSRF against another back-end system](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-another-backend-system) | Server-Side Request Forgery (SSRF) |
 | [Remote code execution via web shell upload](https://portswigger.net/web-security/file-upload/lab-file-upload-remote-code-execution-via-web-shell-upload) | File upload / Remote Code Execution (RCE) |
+| [SQL injection vulnerability allowing login bypass](https://portswigger.net/web-security/sql-injection) | SQL injection / authentication bypass |
 
 ### Skills practiced
 
@@ -32,6 +33,7 @@ This page tracks labs that I have completed in the PortSwigger Web Security Acad
 - Exploring how unkeyed request headers can affect cached responses.
 - Testing SSRF scenarios in which server-side requests reach local and other back-end systems.
 - Identifying an unrestricted file upload issue and demonstrating server-side code execution through an uploaded PHP web shell.
+- Testing SQL injection in an authentication flow and understanding how it can lead to login bypass.
 
 I will add individual technical write-ups as I document the methodology, observations, impact, and mitigations for each lab.
 
@@ -55,6 +57,7 @@ Esta página acompanha os laboratórios que concluí na PortSwigger Web Security
 | [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost) | Server-Side Request Forgery (SSRF) / falsificação de requisição do lado do servidor |
 | [Basic SSRF against another back-end system](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-another-backend-system) | Server-Side Request Forgery (SSRF) / falsificação de requisição do lado do servidor |
 | [Remote code execution via web shell upload](https://portswigger.net/web-security/file-upload/lab-file-upload-remote-code-execution-via-web-shell-upload) | Upload de arquivos / Execução remota de código (RCE) |
+| [SQL injection vulnerability allowing login bypass](https://portswigger.net/web-security/sql-injection) | SQL Injection / bypass de autenticação |
 
 ### Competências praticadas
 
@@ -65,6 +68,7 @@ Esta página acompanha os laboratórios que concluí na PortSwigger Web Security
 - Análise de como cabeçalhos não incluídos na chave de cache podem afetar respostas armazenadas.
 - Teste de cenários de SSRF em que requisições do servidor alcançam serviços locais e outros sistemas de back-end.
 - Identificação de falha de upload irrestrito de arquivos e demonstração de execução de código no servidor por meio de um web shell PHP enviado.
+- Teste de SQL Injection em um fluxo de autenticação e compreensão de como a falha pode permitir o bypass do login.
 
 Vou adicionar documentações técnicas individuais conforme registrar a metodologia, as observações, o impacto e as mitigações de cada laboratório.
 
